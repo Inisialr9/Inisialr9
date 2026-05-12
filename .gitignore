@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pembayaran Internet</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:#f3f4f6;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .card{
+      width:100%;
+      max-width:420px;
+      background:white;
+      border-radius:25px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .header{
+      background:#2563eb;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+
+    .header h1{
+      margin:0;
+      font-size:28px;
+    }
+
+    .header p{
+      margin-top:8px;
+      opacity:0.9;
+      font-size:14px;
+    }
+
+    .content{
+      padding:20px;
+    }
+
+    .payment{
+      border:1px solid #e5e7eb;
+      border-radius:18px;
+      padding:15px;
+      margin-bottom:15px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .left img{
+      width:42px;
+      height:42px;
+      object-fit:contain;
+    }
+
+    .payment-title{
+      font-size:14px;
+      color:#6b7280;
+    }
+
+    .payment-number{
+      font-weight:bold;
+      font-size:18px;
+    }
+
+    .payment-name{
+      font-size:13px;
+      color:#9ca3af;
+    }
+
+    button{
+      background:#2563eb;
+      color:white;
+      border:none;
+      padding:10px 14px;
+      border-radius:12px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    .info{
+      background:#fef3c7;
+      color:#92400e;
+      padding:14px;
+      border-radius:16px;
+      font-size:14px;
+      margin-top:10px;
+    }
+
+    .wa-btn{
+      display:block;
+      text-align:center;
+      background:#22c55e;
+      color:white;
+      text-decoration:none;
+      padding:16px;
+      border-radius:18px;
+      margin-top:20px;
+      font-weight:bold;
+      font-size:18px;
+    }
+
+    .footer{
+      text-align:center;
+      color:#9ca3af;
+      font-size:12px;
+      padding:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="header">
+      <h1>Pembayaran Internet</h1>
+      <p>Silakan pilih metode pembayaran</p>
+    </div>
+
+    <div class="content">
+
+      <!-- BRI -->
+      <div class="payment">
+        <div class="left">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/BRI_2020.svg" />
+          <div>
+            <div class="payment-title">Bank BRI</div>
+            <div class="payment-number">592501044767532</div>
+            <div class="payment-name">a.n Lusi utami</div>
+          </div>
+        </div>
+
+        <button onclick="copyText('592501044767532')">
+          Copy
+        </button>
+      </div>
+
+      <!-- BCA -->
+      <div class="payment">
+        <div class="left">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" />
+          <div>
+            <div class="payment-title">Bank BCA</div>
+            <div class="payment-number">0310637874</div>
+            <div class="payment-name">a.n Fatchurriza</div>
+          </div>
+        </div>
+
+        <button onclick="copyText('0310637874')">
+          Copy
+        </button>
+      </div>
+
+      <!-- DANA -->
+      <div class="payment">
+        <div class="left">
+          <img src="https://cdn.simpleicons.org/dana" />
+          <div>
+            <div class="payment-title">DANA</div>
+            <div class="payment-number">08155556580</div>
+          </div>
+        </div>
+
+        <button onclick="copyText('08155556580')">
+          Copy
+        </button>
+      </div>
+
+      <!-- GOPAY -->
+      <div class="payment">
+        <div class="left">
+          <img src="https://cdn.simpleicons.org/gopay" />
+          <div>
+            <div class="payment-title">GoPay</div>
+            <div class="payment-number">08155556580</div>
+          </div>
+        </div>
+
+        <button onclick="copyText('08155556580')">
+          Copy
+        </button>
+      </div>
+
+      <!-- SEABANK -->
+      <div class="payment">
+        <div class="left">
+          <img src="https://seeklogo.com/images/S/seabank-logo-8D6E3D4B65-seeklogo.com.png" />
+          <div>
+            <div class="payment-title">SeaBank</div>
+            <div class="payment-number">901629379843</div>
+            <div class="payment-name">a.n Fatchurriza</div>
+          </div>
+        </div>
+
+        <button onclick="copyText('901629379843')">
+          Copy
+        </button>
+      </div>
+
+      <div class="info">
+        Setelah transfer, silakan kirim bukti pembayaran ke WhatsApp admin.
+      </div>
+
+      <a class="wa-btn"
+         href="https://wa.me/628155556580"
+         target="_blank">
+         Konfirmasi via WhatsApp
+      </a>
+
+    </div>
+
+    <div class="footer">
+      © 2026 Pembayaran Internet
+    </div>
+
+  </div>
+
+  <script>
+    function copyText(text){
+      navigator.clipboard.writeText(text);
+      alert("Berhasil disalin: " + text);
+    }
+  </script>
+
+</body>
+</html>
